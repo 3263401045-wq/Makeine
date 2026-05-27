@@ -1,0 +1,99 @@
+[
+  {
+    "route": "/novels",
+    "firstLoadUncompressedJsBytes": 1046489,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\08~cwkxu4.yre.js",
+      ".next\\static\\chunks\\0ztw5.nhn8.3a.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  },
+  {
+    "route": "/gallery",
+    "firstLoadUncompressedJsBytes": 527122,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0ny~0r40jr~1b.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  },
+  {
+    "route": "/anime",
+    "firstLoadUncompressedJsBytes": 526754,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\106dsjxqcl2~y.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  },
+  {
+    "route": "/novels/[id]",
+    "firstLoadUncompressedJsBytes": 524190,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0u-zfv5uq5mv1.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  },
+  {
+    "route": "/anime/[id]",
+    "firstLoadUncompressedJsBytes": 521365,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\00qd2vmzaxju1.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 520753,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 520753,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0sdbk4t6d2kc1.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0qohjqj7.f_7p.js",
+      ".next\\static\\chunks\\07uz2g0_38qia.js",
+      ".next\\static\\chunks\\07lhk_q6pmm3r.js",
+      ".next\\static\\chunks\\14w_kqlcp4t3-.js",
+      ".next\\static\\chunks\\turbopack-0~u-t5ezz_6zh.js"
+    ]
+  }
+]

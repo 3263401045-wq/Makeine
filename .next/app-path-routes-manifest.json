@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/anime/[id]/page": "/anime/[id]",
+  "/anime/page": "/anime",
+  "/favicon.ico/route": "/favicon.ico",
+  "/gallery/page": "/gallery",
+  "/novels/[id]/page": "/novels/[id]",
+  "/novels/page": "/novels",
+  "/page": "/"
+}

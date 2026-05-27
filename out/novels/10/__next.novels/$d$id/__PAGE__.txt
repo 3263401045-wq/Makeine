@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[18920,["/_next/static/chunks/0sdbk4t6d2kc1.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0u-zfv5uq5mv1.js"],"default"]
+3:I[97367,["/_next/static/chunks/0sdbk4t6d2kc1.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"h-[calc(100vh-3.5rem)] flex flex-col","children":[["$","div",null,{"className":"flex items-center justify-between px-4 py-2 bg-white border-b border-pink/20","children":[["$","h1",null,{"className":"text-base font-bold text-pink","children":"败犬女主太多了！ 第10卷"}],["$","a",null,{"href":"/novels/vol10.epub","download":true,"className":"px-3 py-1 text-sm rounded-lg bg-blue-light text-blue hover:bg-blue hover:text-white transition-colors","children":"下载 EPUB"}]]}],["$","div",null,{"className":"flex-1 overflow-hidden","children":["$","$L2",null,{"epubUrl":"/novels/vol10.epub","bookId":"10"}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0u-zfv5uq5mv1.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"H8soOBVQL9txh1S8Thxu3"}
+5:null

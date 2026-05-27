@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/anime/[id]/page": "app/anime/[id]/page.js",
+  "/anime/page": "app/anime/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/gallery/page": "app/gallery/page.js",
+  "/novels/[id]/page": "app/novels/[id]/page.js",
+  "/novels/page": "app/novels/page.js",
+  "/page": "app/page.js"
+}

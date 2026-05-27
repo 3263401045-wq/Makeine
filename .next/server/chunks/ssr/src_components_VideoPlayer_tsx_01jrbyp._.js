@@ -1,0 +1,3 @@
+module.exports=[21434,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.s(["default",0,function({src:a,title:d}){let e=(0,c.useRef)(null);return(0,b.jsxs)("div",{className:"w-full",children:[(0,b.jsx)("div",{className:"relative bg-black rounded-2xl overflow-hidden shadow-lg",children:(0,b.jsx)("video",{ref:e,src:a,controls:!0,className:"w-full aspect-video",preload:"metadata",children:"你的浏览器不支持视频播放。"})}),(0,b.jsx)("h2",{className:"mt-3 text-lg font-bold text-text",children:d})]})}])}];
+
+//# sourceMappingURL=src_components_VideoPlayer_tsx_01jrbyp._.js.map

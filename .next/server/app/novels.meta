@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/novels/layout,_N_T_/novels/page,_N_T_/novels"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/novels/__PAGE__",
+    "/novels",
+    "/_index",
+    "/_head"
+  ]
+}
